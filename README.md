@@ -20,7 +20,7 @@ The company and its problem are real and described on the [competition page](htt
 
 | CRISP-DM phase | Step from problem to solution | Status |
 |---|---|---|
-| 1. Business Understanding | Define the problem | Not started |
+| 1. Business Understanding | Define the problem | [Done](notebooks/01_business_understanding.ipynb) |
 | 2. Data Understanding | Find the causes | Not started |
 | 3. Data Preparation | Build a reliable basis | Not started |
 | 4. Modeling | Develop the solution | Not started |
