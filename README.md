@@ -22,7 +22,7 @@ The company and its problem are real and described on the [competition page](htt
 |---|---|---|
 | 1. Business Understanding | Define the problem | [Done](notebooks/01_business_understanding.ipynb) |
 | 2. Data Understanding | Find the causes | [Done](notebooks/02_data_understanding.ipynb) |
-| 3. Data Preparation | Build a reliable basis | Not started |
+| 3. Data Preparation | Build a reliable basis | [Done](notebooks/03_data_preparation.ipynb) |
 | 4. Modeling | Develop the solution | Not started |
 | 5. Evaluation | Prove that it works | Not started |
 | 6. Deployment | Put it to use | Not started |
