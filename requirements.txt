@@ -1,0 +1,8 @@
+jupyterlab
+pandas>=2.2,<3
+numpy
+pyarrow
+matplotlib
+scikit-learn
+lightgbm
+prophet

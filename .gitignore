@@ -1,0 +1,26 @@
+# Competition data must never be committed
+/data/**
+!/data/raw/
+!/data/processed/
+!/data/**/.gitkeep
+*.csv
+*.zip
+*.parquet
+
+# Secrets
+kaggle.json
+access_token*
+.env
+
+# Python and Jupyter
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Trained models
+/models/
+
+# Editors and tools
+.idea/
+.vscode/
+.claude/
