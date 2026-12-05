@@ -25,7 +25,7 @@ The company and its problem are real and described on the [competition page](htt
 | 3. Data Preparation | Build a reliable basis | [Done](notebooks/03_data_preparation.ipynb) |
 | 4. Modeling | Develop the solution | [Done](notebooks/04_modeling.ipynb) |
 | 5. Evaluation | Prove that it works | [Done](notebooks/05_evaluation.ipynb) |
-| 6. Deployment | Put it to use | Not started |
+| 6. Deployment | Put it to use | [Done](notebooks/06_deployment.ipynb) |
 
 ## Setup
 
