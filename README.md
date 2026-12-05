@@ -23,7 +23,7 @@ The company and its problem are real and described on the [competition page](htt
 | 1. Business Understanding | Define the problem | [Done](notebooks/01_business_understanding.ipynb) |
 | 2. Data Understanding | Find the causes | [Done](notebooks/02_data_understanding.ipynb) |
 | 3. Data Preparation | Build a reliable basis | [Done](notebooks/03_data_preparation.ipynb) |
-| 4. Modeling | Develop the solution | Not started |
+| 4. Modeling | Develop the solution | [Done](notebooks/04_modeling.ipynb) |
 | 5. Evaluation | Prove that it works | Not started |
 | 6. Deployment | Put it to use | Not started |
 
@@ -54,6 +54,7 @@ Git ignores everything in `data/`.
 data/raw/        original CSV files (local only)
 data/processed/  prepared files (local only)
 notebooks/       one notebook per CRISP-DM phase
+config/          settings of the chosen solution, frozen in phase 4
 ```
 
 ## Working together

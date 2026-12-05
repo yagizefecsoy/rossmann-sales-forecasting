@@ -1,0 +1,30 @@
+{
+  "method": "Average of LightGBM and Prophet, 50% each",
+  "lightgbm": {
+    "normal_level": "median of 12 weeks",
+    "num_leaves": 31,
+    "n_estimators": 300,
+    "learning_rate": 0.1,
+    "min_child_samples": 100,
+    "subsample": 0.8,
+    "colsample_bytree": 0.7
+  },
+  "prophet": {
+    "yearly_seasonality": true,
+    "weekly_seasonality": true,
+    "regressors": [
+      "Promo",
+      "SchoolHoliday"
+    ],
+    "special_days": "closed holidays of the store (2 days before and after), 10 days before Christmas",
+    "target": "log of sales"
+  },
+  "training": "all rows before the cycle start; retrain before each cycle",
+  "validation_wape": {
+    "V1": 10.21,
+    "V2": 8.32,
+    "V3": 7.99,
+    "V4": 8.07,
+    "WAPE": 8.63
+  }
+}
